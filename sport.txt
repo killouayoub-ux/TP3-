@@ -1,0 +1,6 @@
+1;Ayoub killou;Football;19;300.0;actif
+2;Ayman Baakil;Natation;19;450.0;suspendu
+3;Abdelhamid Bri;Football;18;300.0;actif
+5;Brahim Akhroub;Tennis;20;500.0;suspendu
+6;Hamza Elmeky;Football;18;300.0;suspendu
+7;HOSSAM FGALI;RIGBY;20;600.0;actif

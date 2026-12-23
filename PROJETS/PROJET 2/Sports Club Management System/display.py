@@ -1,6 +1,4 @@
 import data
-
-
 def print_member(member):
     """Affiche les informations d'un adhérent (fonction utilitaire)."""
     print(f"Numéro     : {member['member_id']}")

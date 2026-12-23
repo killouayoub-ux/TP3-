@@ -1,10 +1,7 @@
 import os
-
 FILE_NAME = "sport.txt"                  
 STATUS_VALIDES = ("actif", "suspendu")   
 members = []                             
-
-
 def load_data():
     """Charge les adhérents depuis sport.txt dans la liste members."""
     members.clear()   # Vide la liste (sans la réassigner, pour que les autres modules la voient)

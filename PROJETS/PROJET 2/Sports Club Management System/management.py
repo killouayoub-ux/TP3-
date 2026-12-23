@@ -1,8 +1,6 @@
-import data  
-
+import data 
 AGE_MIN = 5
 AGE_MAX = 100
-
 
 def find_member(member_id):
     """Cherche un adhérent par son identifiant.
