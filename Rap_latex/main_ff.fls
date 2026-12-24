@@ -1,8 +1,8 @@
-PWD c:/Users/killo_ro06qbt/OneDrive/Desktop/Rap_latex
+PWD c:/Users/killo_ro06qbt/OneDrive/Desktop/TP PYTHON/Rap_latex
 INPUT c:/texlive/2026/texmf.cnf
 INPUT c:/texlive/2026/texmf-dist/web2c/texmf.cnf
 INPUT c:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT c:/Users/killo_ro06qbt/OneDrive/Desktop/Rap_latex/main_ff.tex
+INPUT c:/Users/killo_ro06qbt/OneDrive/Desktop/TP PYTHON/Rap_latex/main_ff.tex
 OUTPUT main_ff.log
 INPUT c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
 INPUT c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
