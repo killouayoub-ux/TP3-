@@ -8,7 +8,7 @@ nb_voyelles = 0
 for c in phrase.lower():
     if c in "aeiouy":
         nb_voyelles += 1
-print(nb_voyelles)
+print("nbr de voyelles :", nb_voyelles)
 for mot in mots:
-    print(mot)
-print(max(mots, key=len))
+    print("mot separement :", mot)
+print("le mot le plus long est :", max(mots, key=len))

@@ -6,5 +6,3 @@ identifiant = identifiant.replace("-", "_")
 print(identifiant.startswith("P001"))
 print("2026" in identifiant)
 print(identifiant)
-
-
